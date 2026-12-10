@@ -1,17 +1,12 @@
-# Exercise and demo index
+# Exercise index
 
-The live-demo topics from the supplied session decks are indexed in the repository README. This directory is for independently written practice tasks based on the SAP C_ABAPD learning journeys.
+These are original practice prompts aligned to the topics in the session decks, not copied SAP course tasks. Work through them in the ABAP practice system described in [SETUP.md](SETUP.md), then record your own solution in a separate file or link it from each exercise.
 
-## Add one exercise per file
+- [Session 2 — ABAP fundamentals](exercises/session-02.md)
+- [Session 3 — ABAP SQL, CDS, and EML](exercises/session-03.md)
+- [Session 4 — Quality, text, and SQL](exercises/session-04.md)
+- [Session 5 — Tables, OOP, and exceptions](exercises/session-05.md)
+- [Session 6 — Dictionary modeling](exercises/session-06.md)
+- [Session 7 — CDS modeling](exercises/session-07.md)
 
-Use a filename such as `session-02-first-abap-application.md`, then record:
-
-- Learning journey / unit and objective
-- Prerequisites (SAP system, ADT, package, transport, sample data)
-- Task prompt in your own words
-- Expected behavior or acceptance criteria
-- Optional hints and solution notes
-- Related demo topic and source session/page
-
-Do not copy SAP course prompts or deck code verbatim into a public repository unless you have permission to redistribute it. The source decks carry a confidentiality and proprietary notice.
-
+For each task, note the system/release, prerequisites, acceptance criteria, and whether you ran syntax check and ATC. Don't include credentials, customer data, or SAP course material you don't have rights to redistribute.

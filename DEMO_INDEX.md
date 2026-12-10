@@ -1,57 +1,41 @@
-# Live-demo index
+# Demo index
 
-This is a topic index for the guided live demos shown in the session decks. The corresponding examples and detailed steps are in each linked PDF. Add independently written runnable examples under `demos/` and original learning-journey exercises under `exercises/` as you work through them.
+Use the supplied decks for the full instructor-led steps. This index links to independently written practice examples and records the subjects covered.
 
 ## Session 2 — Basic ABAP Programming
 
-1. Your first ABAP Cloud application
-2. Data objects and types
-3. Control structures
-4. Simple internal tables
-5. Debugging an ABAP program
-6. Define a local class
-7. Creating instances
-8. Define and call methods
-9. Functional methods
-10. Constructors
+Your first ABAP Cloud application; data objects and types; control structures; internal tables; debugging; local classes; instances; methods; functional methods; constructors.
+
+[Session deck](sessions/session-02/basic-abap-programming.pdf) · [Demo notes](demos/session-02/README.md) · [Exercise](exercises/session-02.md)
 
 ## Session 3 — Basic ABAP Programming
 
-1. Basic SELECT statements
-2. Working with CDS views
-3. Declaring structures
-4. Working with structures
-5. Declaring complex tables
-6. Fill and access internal tables
-7. Complex tables in ABAP SQL
-8. Using EML
-9. From table to Fiori app (RAP)
+ABAP SQL; CDS views; structures; complex tables; table access; EML; RAP and Fiori.
+
+[Session deck](sessions/session-03/basic-abap-programming.pdf) · [Demo notes](demos/session-03/README.md) · [Exercise](exercises/session-03.md)
 
 ## Session 4 — Deepening Your ABAP Programming Knowledge
 
-1. ABAP Test Cockpit
-2. ABAP Unit
-3. Performance analysis
-4. Type conversions
-5. Dates, times, and timestamps
-6. Translatable text
-7. String functions and regular expressions
-8. Joins, including outer and nested joins
-9. SQL expressions, functions, sorting, and aggregation
+ATC; ABAP Unit; performance analysis; conversions; dates and timestamps; text; strings and regex; joins; SQL expressions.
+
+[Session deck](sessions/session-04/deepening-abap-programming.pdf) · [Demo notes](demos/session-04/README.md) · [Exercise](exercises/session-04.md)
 
 ## Session 5 — Deepening Your ABAP Programming Knowledge
 
-1. Sorted and hashed tables
-2. CDS access control
-3. Authority check
-4. Inheritance
-5. Casting and polymorphism
-6. Controlling instantiation
-7. Handling exceptions
-8. Your own exception class
-9. Documenting the carrier class with ABAP Doc
+Sorted and hashed tables; CDS access control; authority checks; inheritance; polymorphism; exceptions; ABAP Doc.
 
-## Sessions 6–7 — Data Modeling
+[Session deck](sessions/session-05/deepening-abap-programming.pdf) · [Demo notes](demos/session-05/README.md) · [Exercise](exercises/session-05.md)
 
-The decks guide the learner through building related Dictionary objects and CDS views for an employee/department model. Session 6 covers domains, data elements, tables, structures, includes, table types, and an ABAP demo class for test data and reads. Session 7 builds reuse and consumption views, associations, path expressions, query parameters, aggregation, access controls, metadata extensions, and extensions to Dictionary/CDS objects. See the corresponding session PDFs for the object names, steps, and code.
+## Session 6 — Data Modeling in ABAP Dictionary
 
+Domains, data elements, tables, structures, includes, table types, and ABAP use of Dictionary objects.
+
+[Session deck](sessions/session-06/data-modeling-abap-dictionary.pdf) · [Demo notes](demos/session-06/README.md) · [Exercise](exercises/session-06.md)
+
+## Session 7 — Data Modeling with ABAP CDS
+
+CDS views, associations, path expressions, parameters, aggregation, access control, metadata extensions, and extensions.
+
+[Session deck](sessions/session-07/data-modeling-abap-cds.pdf) · [Demo notes](demos/session-07/README.md) · [Exercise](exercises/session-07.md)
+
+Session 2 includes a small executable ABAP Cloud classrun example in [internal-tables.clas.abap](demos/session-02/internal-tables.clas.abap). Add further original examples under the matching `demos/session-NN/` folder.
